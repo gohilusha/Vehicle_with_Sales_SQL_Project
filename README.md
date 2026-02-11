@@ -1,6 +1,5 @@
-# Vehicle_with_Sales_SQL_Project
-SQL Server Project using Cars, Customers and Sales Data with Stored Procedures and Analysis Queries
 # Vehicle With Sales SQL Server Project
+SQL Server Project using Cars, Customers and Sales Data with Stored Procedures and Analysis Queries
 
  📌 Project Overview
 This project demonstrates SQL Server database design and sales analysis.
